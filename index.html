@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>drid_1</title>
+</head>
+<style>
+    *{
+  margin: 0px;
+  padding: 0px;
+}
+.container{
+  display:grid;
+  grid-template: 50% repeat(2, 25%)/ 1fr 33% 16%;
+  width: 100vv;
+  height: 100vh;
+  background: blue;
+}
+#salmo{
+  background: salmon;
+  grid-area: 1/1/2/2
+}
+#rosa{
+  background: pink;
+  grid-area: 1/2/2/4
+}
+#vermell{
+  background: red;
+  grid-area: 2/1/4/3
+}
+#marro{
+  background: brown;
+  grid-area: 2/3/3/4
+}
+#verd{
+  background: green;
+  grid-area: 3/3/4/4;
+}
+</style>
+<body>
+<div class="container">
+  <div id="salmo"></div>
+  <div id="rosa"></div>
+  <div id="vermell"></div>
+  <div id="marro"></div>
+  <div id="verd"></div>
+</div> 
+</body>
+</html>
